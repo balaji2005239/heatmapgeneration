@@ -1,0 +1,19 @@
+# ── Web framework ─────────────────────────────────────────────────────────────
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# ── Video processing ──────────────────────────────────────────────────────────
+opencv-python>=4.9.0
+
+# ── Person detection (YOLOv8) — downloads ~6 MB model on first run ────────────
+ultralytics>=8.0.0
+
+# ── Multi-person tracking (DeepSORT) ─────────────────────────────────────────
+deep-sort-realtime>=1.3.2
+
+# ── Anomaly detection (optional but recommended) ─────────────────────────────
+scikit-learn>=1.4.0
+numpy>=1.24.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+werkzeug>=3.0.0      # included with Flask; explicit for secure_filename
